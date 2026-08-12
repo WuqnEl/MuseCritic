@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Training and evaluation artifacts
+*.log
+runs/
+output/
+outputs/
+checkpoint-*/
+final_model/
+decoded_audio/
+
+# Model weights
+*.bin
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
